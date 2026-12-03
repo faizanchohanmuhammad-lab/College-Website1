@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - GCT Bhakkar</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/check.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top" style="background-color: #032d69;">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="GCT Bhakkar Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <p class="small mb-0 text-white-50">Government College of Technology</p>
+        </div>
+      </a>
+      <!-- Navbar -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link px-3 active" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="admission.html">Admission</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="facality.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Search -->
+      <div class="search-box position-relative">
+        <button id="searchToggle" class="btn text-white fs-4">
+          <i class="bi bi-search"></i>
+        </button>
+        <div class="search-input position-absolute end-0">
+          <input type="text" class="form-control" placeholder="Search courses...">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Courses Hero -->
+  <section class="courses-hero py-5" style="background: linear-gradient(rgba(3,45,105,0.9), rgba(3,45,105,0.9)), url('images/courses-banner.jpg'); background-size: cover; background-position: center;">
+    <div class="container text-center text-white py-5">
+      <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">Technical Courses & Programs</h1>
+      <p class="fs-5 mb-4 animate__animated animate__fadeInUp">5 Diploma Programs + Skill Development Courses</p>
+      <a href="#diploma-programs" class="btn btn-warning btn-lg px-5 animate__animated animate__pulse">
+        <i class="bi bi-arrow-down-circle me-2"></i>Explore Programs
+      </a>
+    </div>
+  </section>
+
+  <!-- Course Categories -->
+  <section class="course-categories py-5 bg-light">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="category-card text-center p-5 border rounded bg-white shadow h-100">
+            <div class="category-icon mb-4">
+              <i class="bi bi-award fs-1 text-primary"></i>
+            </div>
+            <h3 class="fw-bold mb-3">3-Year Diploma Programs</h3>
+            <p class="mb-4">DAE equivalent technical education with government certification</p>
+            <ul class="list-unstyled text-start">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> 5 Technical Specializations</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> 70% Practical Training</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> Industry-Relevant Curriculum</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> DAE Equivalent Certificate</li>
+            </ul>
+            <a href="#diploma-programs" class="btn btn-primary mt-3">View Diploma Programs</a>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="category-card text-center p-5 border rounded bg-white shadow h-100">
+            <div class="category-icon mb-4">
+              <i class="bi bi-tools fs-1 text-primary"></i>
+            </div>
+            <h3 class="fw-bold mb-3">Short Term Courses</h3>
+            <p class="mb-4">6-month skill development programs for immediate employment</p>
+            <ul class="list-unstyled text-start">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> 10+ Vocational Courses</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> 80% Practical Training</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> TEVTA Certification</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i> Job Placement Assistance</li>
+            </ul>
+            <a href="#short-courses" class="btn btn-primary mt-3">View Short Courses</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Diploma Programs -->
+  <section id="diploma-programs" class="diploma-programs py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">Our 5 Diploma Programs</h2>
+        <p class="lead text-muted">3-Year DAE Equivalent Technical Education</p>
+        <div class="header-divider mx-auto">
+          <span class="divider-line"></span>
+          <i class="bi bi-star-fill text-warning"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <!-- 1. CIT -->
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="diploma-card border-0 shadow-lg h-100">
+            <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #032d69, #1a4a8a);">
+              <h4 class="mb-0">CIT</h4>
+              <p class="mb-0">Computer Information Technology</p>
+            </div>
+            <div class="card-body p-4">
+              <div class="text-center mb-4">
+                <img src="images/cit (1).jpeg" alt="CIT Lab" class="img-fluid rounded" style="height: 150px; width: 100%; object-fit: cover;">
+              </div>
+              <h5 class="fw-bold mb-3">Course Overview</h5>
+              <p>Comprehensive training in computer programming, web development, networking, and database management.</p>
+              
+              <h6 class="fw-bold mt-4 mb-3">Key Subjects:</h6>
+              <div class="row">
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-code-slash text-primary me-2"></i>Programming</li>
+                    <li><i class="bi bi-globe text-primary me-2"></i>Web Development</li>
+                    <li><i class="bi bi-database text-primary me-2"></i>Database</li>
+                  </ul>
+                </div>
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-wifi text-primary me-2"></i>Networking</li>
+                    <li><i class="bi bi-phone text-primary me-2"></i>Mobile Apps</li>
+                    <li><i class="bi bi-shield-check text-primary me-2"></i>Cyber Security</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div class="course-info mt-4">
+                <div class="row text-center">
+                  <div class="col-4">
+                    <i class="bi bi-clock text-primary"></i>
+                    <p class="small mb-0">3 Years</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-people text-primary"></i>
+                    <p class="small mb-0">60 Seats</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-briefcase text-primary"></i>
+                    <p class="small mb-0">90% Jobs</p>
+                  </div>
+                </div>
+              </div>
+              
+              <h6 class="fw-bold mt-4">Career Opportunities:</h6>
+              <div class="career-tags">
+                <span class="badge bg-light text-dark">Web Developer</span>
+                <span class="badge bg-light text-dark">Network Admin</span>
+                <span class="badge bg-light text-dark">Database Manager</span>
+                <span class="badge bg-light text-dark">Software Tester</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-top pt-3">
+              <a href="admission.html" class="btn btn-primary w-100">
+                <i class="bi bi-arrow-right me-2"></i>Apply Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Mechanical Technology -->
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="diploma-card border-0 shadow-lg h-100">
+            <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #dc3545, #c82333);">
+              <h4 class="mb-0">MT</h4>
+              <p class="mb-0">Mechanical Technology</p>
+            </div>
+            <div class="card-body p-4">
+              <div class="text-center mb-4">
+                <img src="images/mechanical.jpeg" alt="Mechanical Workshop" class="img-fluid rounded" style="height: 150px; width: 100%; object-fit: cover;">
+              </div>
+              <h5 class="fw-bold mb-3">Course Overview</h5>
+              <p>Training in machine design, manufacturing processes, thermodynamics, and industrial maintenance.</p>
+              
+              <h6 class="fw-bold mt-4 mb-3">Key Subjects:</h6>
+              <div class="row">
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-tools text-primary me-2"></i>Workshop Tech</li>
+                    <li><i class="bi bi-thermometer text-primary me-2"></i>Thermodynamics</li>
+                    <li><i class="bi bi-gear text-primary me-2"></i>Machine Design</li>
+                  </ul>
+                </div>
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-robot text-primary me-2"></i>CAD/CAM</li>
+                    <li><i class="bi bi-wrench text-primary me-2"></i>Maintenance</li>
+                    <li><i class="bi bi-factory text-primary me-2"></i>Manufacturing</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div class="course-info mt-4">
+                <div class="row text-center">
+                  <div class="col-4">
+                    <i class="bi bi-clock text-primary"></i>
+                    <p class="small mb-0">3 Years</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-people text-primary"></i>
+                    <p class="small mb-0">60 Seats</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-tools text-primary"></i>
+                    <p class="small mb-0">Hands-on</p>
+                  </div>
+                </div>
+              </div>
+              
+              <h6 class="fw-bold mt-4">Career Opportunities:</h6>
+              <div class="career-tags">
+                <span class="badge bg-light text-dark">Mechanical Supervisor</span>
+                <span class="badge bg-light text-dark">CAD Operator</span>
+                <span class="badge bg-light text-dark">Maintenance Engineer</span>
+                <span class="badge bg-light text-dark">Quality Inspector</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-top pt-3">
+              <a href="admission.html" class="btn btn-primary w-100">
+                <i class="bi bi-arrow-right me-2"></i>Apply Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Electrical Technology -->
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="diploma-card border-0 shadow-lg h-100">
+            <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #ffc107, #e0a800);">
+              <h4 class="mb-0">ET</h4>
+              <p class="mb-0">Electrical Technology</p>
+            </div>
+            <div class="card-body p-4">
+              <div class="text-center mb-4">
+                <img src="images/ELTR.jpeg" alt="Electrical Lab" class="img-fluid rounded" style="height: 150px; width: 100%; object-fit: cover;">
+              </div>
+              <h5 class="fw-bold mb-3">Course Overview</h5>
+              <p>Training in electrical circuits, power systems, installations, solar energy, and maintenance.</p>
+              
+              <h6 class="fw-bold mt-4 mb-3">Key Subjects:</h6>
+              <div class="row">
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-lightning text-primary me-2"></i>Power Systems</li>
+                    <li><i class="bi bi-sun text-primary me-2"></i>Solar Energy</li>
+                    <li><i class="bi bi-plug text-primary me-2"></i>Circuits</li>
+                  </ul>
+                </div>
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-cpu text-primary me-2"></i>PLC Systems</li>
+                    <li><i class="bi bi-house text-primary me-2"></i>Wiring</li>
+                    <li><i class="bi bi-shield text-primary me-2"></i>Safety</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div class="course-info mt-4">
+                <div class="row text-center">
+                  <div class="col-4">
+                    <i class="bi bi-clock text-primary"></i>
+                    <p class="small mb-0">3 Years</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-people text-primary"></i>
+                    <p class="small mb-0">60 Seats</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-bolt text-primary"></i>
+                    <p class="small mb-0">Power Sector</p>
+                  </div>
+                </div>
+              </div>
+              
+              <h6 class="fw-bold mt-4">Career Opportunities:</h6>
+              <div class="career-tags">
+                <span class="badge bg-light text-dark">Electrical Technician</span>
+                <span class="badge bg-light text-dark">Solar Installer</span>
+                <span class="badge bg-light text-dark">Maintenance Engineer</span>
+                <span class="badge bg-light text-dark">Wiring Contractor</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-top pt-3">
+              <a href="admission.html" class="btn btn-primary w-100">
+                <i class="bi bi-arrow-right me-2"></i>Apply Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Civil Technology -->
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="diploma-card border-0 shadow-lg h-100">
+            <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #198754, #157347);">
+              <h4 class="mb-0">CT</h4>
+              <p class="mb-0">Civil Technology</p>
+            </div>
+            <div class="card-body p-4">
+              <div class="text-center mb-4">
+                <img src="images/CT.jpg" alt="Civil Lab" class="img-fluid rounded" style="height: 150px; width: 100%; object-fit: cover;">
+              </div>
+              <h5 class="fw-bold mb-3">Course Overview</h5>
+              <p>Training in construction technology, surveying, structure design, and quantity surveying.</p>
+              
+              <h6 class="fw-bold mt-4 mb-3">Key Subjects:</h6>
+              <div class="row">
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-building text-primary me-2"></i>Construction Tech</li>
+                    <li><i class="bi bi-rulers text-primary me-2"></i>Surveying</li>
+                    <li><i class="bi bi-bricks text-primary me-2"></i>Structure Design</li>
+                  </ul>
+                </div>
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-calculator text-primary me-2"></i>Quantity Survey</li>
+                    <li><i class="bi bi-droplet text-primary me-2"></i>Hydraulics</li>
+                    <li><i class="bi bi-hammer text-primary me-2"></i>Material Testing</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div class="course-info mt-4">
+                <div class="row text-center">
+                  <div class="col-4">
+                    <i class="bi bi-clock text-primary"></i>
+                    <p class="small mb-0">3 Years</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-people text-primary"></i>
+                    <p class="small mb-0">60 Seats</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-cone-striped text-primary"></i>
+                    <p class="small mb-0">Construction</p>
+                  </div>
+                </div>
+              </div>
+              
+              <h6 class="fw-bold mt-4">Career Opportunities:</h6>
+              <div class="career-tags">
+                <span class="badge bg-light text-dark">Site Supervisor</span>
+                <span class="badge bg-light text-dark">Surveyor</span>
+                <span class="badge bg-light text-dark">Quantity Surveyor</span>
+                <span class="badge bg-light text-dark">Structure Designer</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-top pt-3">
+              <a href="admission.html" class="btn btn-primary w-100">
+                <i class="bi bi-arrow-right me-2"></i>Apply Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Electronics Technology -->
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="diploma-card border-0 shadow-lg h-100">
+            <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #6f42c1, #5a32a3);">
+              <h4 class="mb-0">ELECT</h4>
+              <p class="mb-0">Electronics Technology</p>
+            </div>
+            <div class="card-body p-4">
+              <div class="text-center mb-4">
+                <img src="images/electrical.jpeg" alt="Electronics Lab" class="img-fluid rounded" style="height: 150px; width: 100%; object-fit: cover;">
+              </div>
+              <h5 class="fw-bold mb-3">Course Overview</h5>
+              <p>Training in electronic circuits, microcontrollers, digital systems, and communication technology.</p>
+              
+              <h6 class="fw-bold mt-4 mb-3">Key Subjects:</h6>
+              <div class="row">
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-cpu text-primary me-2"></i>Microcontrollers</li>
+                    <li><i class="bi bi-diagram-3 text-primary me-2"></i>Digital Systems</li>
+                    <li><i class="bi bi-broadcast text-primary me-2"></i>Communication</li>
+                  </ul>
+                </div>
+                <div class="col-6">
+                  <ul class="list-unstyled">
+                    <li><i class="bi bi-lightning-charge text-primary me-2"></i>Circuits</li>
+                    <li><i class="bi bi-robot text-primary me-2"></i>Automation</li>
+                    <li><i class="bi bi-tv text-primary me-2"></i>Instrumentation</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <div class="course-info mt-4">
+                <div class="row text-center">
+                  <div class="col-4">
+                    <i class="bi bi-clock text-primary"></i>
+                    <p class="small mb-0">3 Years</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-people text-primary"></i>
+                    <p class="small mb-0">60 Seats</p>
+                  </div>
+                  <div class="col-4">
+                    <i class="bi bi-motherboard text-primary"></i>
+                    <p class="small mb-0">Electronics</p>
+                  </div>
+                </div>
+              </div>
+              
+              <h6 class="fw-bold mt-4">Career Opportunities:</h6>
+              <div class="career-tags">
+                <span class="badge bg-light text-dark">Electronics Technician</span>
+                <span class="badge bg-light text-dark">Microcontroller Programmer</span>
+                <span class="badge bg-light text-dark">Communication Technician</span>
+                <span class="badge bg-light text-dark">Automation Engineer</span>
+              </div>
+            </div>
+            <div class="card-footer bg-transparent border-top pt-3">
+              <a href="admission.html" class="btn btn-primary w-100">
+                <i class="bi bi-arrow-right me-2"></i>Apply Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course Comparison (remains last) -->
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="comparison-card border-0 shadow-lg h-100 p-4">
+            <h4 class="fw-bold mb-4 text-center" style="color: #032d69;">Program Comparison</h4>
+            
+            <div class="comparison-table">
+              <table class="table table-bordered">
+                <thead>
+                  <tr>
+                    <th>Feature</th>
+                    <th>Diploma</th>
+                    <th>Short Course</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Duration</td>
+                    <td>3 Years</td>
+                    <td>6 Months</td>
+                  </tr>
+                  <tr>
+                    <td>Eligibility</td>
+                    <td>Matric Science</td>
+                    <td>Matric Any</td>
+                  </tr>
+                  <tr>
+                    <td>Practical</td>
+                    <td>70%</td>
+                    <td>80%</td>
+                  </tr>
+                  <tr>
+                    <td>Certificate</td>
+                    <td>DAE Equivalent</td>
+                    <td>TEVTA</td>
+                  </tr>
+                  <tr>
+                    <td>Job Level</td>
+                    <td>Supervisor</td>
+                    <td>Skilled Worker</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            
+            <div class="text-center mt-4">
+              <h6 class="fw-bold">Need Help Choosing?</h6>
+              <p class="small mb-3">Contact our career counseling team</p>
+              <a href="contact.html" class="btn btn-outline-primary">
+                <i class="bi bi-chat-left-text me-2"></i>Get Counseling
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Short Term Courses -->
+  <section id="short-courses" class="short-courses py-5 bg-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">Short Term Skill Development Courses</h2>
+        <p class="lead text-muted">6-Month Vocational Training Programs</p>
+        <div class="header-divider mx-auto">
+          <span class="divider-line"></span>
+          <i class="bi bi-tools text-warning"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Electrician -->
+        <div class="col-md-6 col-lg-3">
+          <div class="short-course-card border-0 shadow h-100">
+            <div class="course-image">
+              <img src="images/Electrician.jpg" alt="Electrician Course" class="img-fluid">
+            </div>
+            <div class="course-content p-3">
+              <h5 class="fw-bold mb-2">Domestic Electrician</h5>
+              <p class="small mb-3">House wiring, MCB installation, troubleshooting</p>
+              <div class="course-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-primary"></i>
+                  <span class="small">6 Months</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-currency-dollar text-primary"></i>
+                  <span class="small">PKR 15,000</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-primary"></i>
+                  <span class="small">TEVTA Certified</span>
+                </div>
+              </div>
+              <a href="admission.html" class="btn btn-sm btn-primary w-100 mt-3">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building Painter -->
+        <div class="col-md-6 col-lg-3">
+          <div class="short-course-card border-0 shadow h-100">
+            <div class="course-image">
+              <img src="images/Painter.jpg" alt="Painter Course" class="img-fluid">
+            </div>
+            <div class="course-content p-3">
+              <h5 class="fw-bold mb-2">Building Painter</h5>
+              <p class="small mb-3">Wall painting, surface preparation, color mixing</p>
+              <div class="course-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-primary"></i>
+                  <span class="small">6 Months</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-currency-dollar text-primary"></i>
+                  <span class="small">PKR 12,000</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-primary"></i>
+                  <span class="small">TEVTA Certified</span>
+                </div>
+              </div>
+              <a href="admission.html" class="btn btn-sm btn-primary w-100 mt-3">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plumbing -->
+        <div class="col-md-6 col-lg-3">
+          <div class="short-course-card border-0 shadow h-100">
+            <div class="course-image">
+              <img src="images/Plumber.jpg" alt="Plumbing Course" class="img-fluid">
+            </div>
+            <div class="course-content p-3">
+              <h5 class="fw-bold mb-2">Plumbing Technician</h5>
+              <p class="small mb-3">Sanitary systems, water line installation</p>
+              <div class="course-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-primary"></i>
+                  <span class="small">6 Months</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-currency-dollar text-primary"></i>
+                  <span class="small">PKR 13,000</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-primary"></i>
+                  <span class="small">TEVTA Certified</span>
+                </div>
+              </div>
+              <a href="admission.html" class="btn btn-sm btn-primary w-100 mt-3">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shuttering -->
+        <div class="col-md-6 col-lg-3">
+          <div class="short-course-card border-0 shadow h-100">
+            <div class="course-image">
+              <img src="images/Wring.jpg" alt="Welding Course" class="img-fluid">
+            </div>
+            <div class="course-content p-3">
+              <h5 class="fw-bold mb-2">Shuttering</h5>
+              <p class="small mb-3">shuttering of bigest Buildings</p>
+              <div class="course-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-primary"></i>
+                  <span class="small">6 Months</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-currency-dollar text-primary"></i>
+                  <span class="small">PKR 16,000</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-primary"></i>
+                  <span class="small">TEVTA Certified</span>
+                </div>
+              </div>
+              <a href="admission.html" class="btn btn-sm btn-primary w-100 mt-3">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- More courses... -->
+      </div>
+      
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-outline-primary btn-lg">
+          <i class="bi bi-plus-circle me-2"></i>View All Short Courses
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Our Courses -->
+  <section class="why-choose py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">Why Choose GCT Courses?</h2>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-card text-center p-4 border rounded h-100">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-briefcase fs-1 text-primary"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Industry Relevant</h4>
+            <p>Curriculum designed in collaboration with industry experts</p>
+            <ul class="list-unstyled text-start mt-3">
+              <li><i class="bi bi-check-circle text-success me-2"></i> Industry Visits</li>
+              <li><i class="bi bi-check-circle text-success me-2"></i> Guest Lectures</li>
+              <li><i class="bi bi-check-circle text-success me-2"></i> Updated Syllabus</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="feature-card text-center p-4 border rounded h-100">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-tools fs-1 text-primary"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Practical Focus</h4>
+            <p>70% practical training with modern equipment</p>
+            <ul class="list-unstyled text-start mt-3">
+              <li><i class="bi bi-check-circle text-success me-2"></i> Modern Labs</li>
+              <li><i class="bi bi-check-circle text-success me-2"></i> Workshop Training</li>
+              <li><i class="bi bi-check-circle text-success me-2"></i> Real Projects</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="feature-card text-center p-4 border rounded h-100">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-award fs-1 text-primary"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Government Certified</h4>
+            <p>Recognized by TEVTA Punjab & Technical Boards</p>
+            <ul class="list-unstyled text-start mt-3">
+              <li><i class="bi bi-check-circle text-success me-2"></i> DAE Equivalent</li>
+              <li><i class="bi bi-check-circle text-success me-2"></i> TEVTA Certification</li>
+              <li><i class="bi bi-check-circle text-success me-2"></i> Industry Recognition</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-white pt-5 pb-3" style="background-color: #032d69;">
+    <div class="container">
+      <div class="row gy-4">
+        
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Government College of Technology<br>Premier Technical Education Institute</p>
+          <p><i class="bi bi-telephone me-2"></i>0458-11122233</p>
+          <p><i class="bi bi-envelope me-2"></i>gctbhakkar11@gmail.com</p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="index.htmll" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="courses.html" class="nav-link text-white-50 ps-0 pb-1">Diploma Programs</a>
+            <a href="admission.html" class="nav-link text-white-50 ps-0 pb-1">Admission 2025</a>
+            <a href="facality.html" class="nav-link text-white-50 ps-0 pb-1">Campus Facilities</a>
+            <a href="events.html" class="nav-link text-white-50 ps-0 pb-1">Events & Activities</a>
+          </nav>
+        </div>
+
+        <!-- Diploma Programs -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Our Programs</h4>
+          <nav class="nav flex-column">
+            <a href="courses.html#cit" class="nav-link text-white-50 ps-0 pb-1">CIT - Computer IT</a>
+            <a href="courses.html#mt" class="nav-link text-white-50 ps-0 pb-1">MT - Mechanical</a>
+            <a href="courses.html#et" class="nav-link text-white-50 ps-0 pb-1">ET - Electrical</a>
+            <a href="courses.html#ct" class="nav-link text-white-50 ps-0 pb-1">CT - Civil</a>
+            <a href="courses.html#elect" class="nav-link text-white-50 ps-0 pb-1">ELECT - Electronics</a>
+          </nav>
+        </div>
+
+        <!-- Social Media -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Connect With Us</h4>
+          <p>Follow us on social media for updates</p>
+          <div class="social-icons">
+            <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white me-3 fs-4"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+          </div>
+          <div class="mt-4">
+            <h6 class="fw-bold text-warning">Campus Hours</h6>
+            <p class="small mb-0">Mon-Sat: 8:00 AM - 3:00 PM<br>Friday: 8:00 AM - 12:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Copyright -->
+      <div class="text-center">
+        <p class="mb-0">
+          © 2025 Government College of Technology Bhakkar. All Rights Reserved.
+          | Developed by: GCT Bhakkar Web Team
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Search toggle
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+    
+    if(searchToggle) {
+      searchToggle.addEventListener("click", () => {
+        searchInput.classList.toggle("active");
+        const input = searchInput.querySelector("input");
+        if (searchInput.classList.contains("active")) {
+          setTimeout(() => input.focus(), 300);
+        }
+      });
+    }
+
+    // Diploma cards animation
+    const diplomaCards = document.querySelectorAll('.diploma-card');
+    diplomaCards.forEach(card => {
+      card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-10px)';
+        this.style.transition = 'transform 0.3s ease';
+        this.style.boxShadow = '0 15px 30px rgba(0,0,0,0.15)';
+      });
+      card.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+        this.style.boxShadow = '';
+      });
+    });
+
+    // Short course cards
+    const shortCourseCards = document.querySelectorAll('.short-course-card');
+    shortCourseCards.forEach(card => {
+      card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-5px)';
+        this.style.transition = 'transform 0.3s ease';
+      });
+      card.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+      });
+    });
+
+    // Feature cards hover
+    const featureCards = document.querySelectorAll('.feature-card');
+    featureCards.forEach(card => {
+      card.addEventListener('mouseenter', function() {
+        this.style.borderColor = '#032d69';
+        this.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+      });
+      card.addEventListener('mouseleave', function() {
+        this.style.borderColor = '';
+        this.style.boxShadow = '';
+      });
+    });
+  </script>
+
+  <style>
+    /* Custom Styles */
+    .courses-hero {
+      height: 400px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .category-card {
+      transition: transform 0.3s ease;
+    }
+    
+    .category-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+    }
+    
+    .category-icon {
+      width: 80px;
+      height: 80px;
+      background: #f0f7ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+    
+    .header-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 200px;
+    }
+    
+    .divider-line {
+      flex: 1;
+      height: 2px;
+      background: #032d69;
+    }
+    
+    .diploma-card {
+      border-radius: 10px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .diploma-card .card-header {
+      padding: 20px;
+    }
+    
+    .career-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 10px;
+    }
+    
+    .short-course-card {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    
+    .course-image {
+      height: 150px;
+      overflow: hidden;
+    }
+    
+    .course-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    
+    .short-course-card:hover .course-image img {
+      transform: scale(1.1);
+    }
+    
+    .course-details {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+    }
+    
+    .detail-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    
+    .comparison-card {
+      border-radius: 10px;
+      background: #f8f9fa;
+    }
+    
+    .comparison-table table {
+      margin-bottom: 0;
+    }
+    
+    .comparison-table th {
+      background: #032d69;
+      color: white;
+    }
+    
+    .feature-card {
+      transition: all 0.3s ease;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .feature-icon {
+      width: 70px;
+      height: 70px;
+      background: #f0f7ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+    
+    @media (max-width: 768px) {
+      .courses-hero {
+        height: 300px;
+      }
+      
+      .courses-hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</body>
+</html>

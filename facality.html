@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facilities - GCT Bhakkar</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/check.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top" style="background-color: #032d69;">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="GCT Bhakkar Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <p class="small mb-0 text-white-50">Government College of Technology</p>
+        </div>
+      </a>
+      <!-- Navbar -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="admission.html">Admission</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3 active" href="facality.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Search -->
+      <div class="search-box position-relative">
+        <button id="searchToggle" class="btn text-white fs-4">
+          <i class="bi bi-search"></i>
+        </button>
+        <div class="search-input position-absolute end-0">
+          <input type="text" class="form-control" placeholder="Search facilities...">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Facilities Hero -->
+  <section class="facilities-hero py-5" style="background: linear-gradient(rgba(3,45,105,0.9), rgba(3,45,105,0.9)), url('images/campus-panorama.jpg'); background-size: cover; background-position: center;">
+    <div class="container text-center text-white py-5">
+      <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">Campus Facilities</h1>
+      <p class="fs-5 mb-4 animate__animated animate__fadeInUp">Modern Infrastructure in Beautiful Green Campus</p>
+      <a href="#campus-tour" class="btn btn-warning btn-lg px-5 animate__animated animate__pulse">
+        <i class="bi bi-play-circle me-2"></i>Virtual Campus Tour
+      </a>
+    </div>
+  </section>
+
+  <!-- Quick Facilities Overview -->
+  <section class="facilities-overview py-5 bg-light">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3 col-6">
+          <div class="overview-item text-center">
+            <div class="overview-icon mb-3">
+              <i class="bi bi-laptop fs-1" style="color: #032d69;"></i>
+            </div>
+            <h4 class="fw-bold">15+</h4>
+            <p class="small mb-0">Modern Labs</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="overview-item text-center">
+            <div class="overview-icon mb-3">
+              <i class="bi bi-book fs-1" style="color: #032d69;"></i>
+            </div>
+            <h4 class="fw-bold">10K+</h4>
+            <p class="small mb-0">Books Library</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="overview-item text-center">
+            <div class="overview-icon mb-3">
+              <i class="bi bi-tree fs-1" style="color: #032d69;"></i>
+            </div>
+            <h4 class="fw-bold">5 Acre</h4>
+            <p class="small mb-0">Green Campus</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="overview-item text-center">
+            <div class="overview-icon mb-3">
+              <i class="bi bi-shield-check fs-1" style="color: #032d69;"></i>
+            </div>
+            <h4 class="fw-bold">24/7</h4>
+            <p class="small mb-0">Campus Security</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Facilities -->
+  <section class="academic-facilities py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">Academic Facilities</h2>
+        <p class="lead text-muted">State-of-the-Art Learning Infrastructure</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Computer Labs -->
+        <div class="col-md-6">
+          <div class="facility-card border-0 shadow-lg h-100">
+            <div class="facility-image">
+              <img src="images/classroom.jpg" alt="Computer Lab" class="img-fluid">
+              <div class="facility-badge">Air Conditioned</div>
+            </div>
+            <div class="facility-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-pc-display-horizontal text-primary me-2"></i>Computer Labs
+              </h4>
+              <p>Fully equipped with latest computers, high-speed internet, and specialized software.</p>
+              <div class="facility-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>50+ Latest Computers</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>CISCO Networking Equipment</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Programming & Design Software</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>24/7 Internet Access</span>
+                </div>
+              </div>
+              <div class="facility-timing mt-3">
+                <i class="bi bi-clock text-primary me-2"></i>
+                <span class="small">Open: 8:00 AM - 8:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mechanical Workshop -->
+        <div class="col-md-6">
+          <div class="facility-card border-0 shadow-lg h-100">
+            <div class="facility-image">
+              <img src="images/mechanical.jpeg" alt="Mechanical Workshop" class="img-fluid">
+              <div class="facility-badge">Industrial Grade</div>
+            </div>
+            <div class="facility-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-gear text-primary me-2"></i>Mechanical Workshop
+              </h4>
+              <p>Complete workshop with modern machinery for hands-on mechanical training.</p>
+              <div class="facility-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>CNC Machines</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Lathe & Milling Machines</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Welding Stations</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Fabrication Equipment</span>
+                </div>
+              </div>
+              <div class="facility-timing mt-3">
+                <i class="bi bi-people text-primary me-2"></i>
+                <span class="small">Capacity: 50 Students</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electrical Labs -->
+        <div class="col-md-6">
+          <div class="facility-card border-0 shadow-lg h-100">
+            <div class="facility-image">
+              <img src="images/ET.jpeg" alt="Electrical Lab" class="img-fluid">
+              <div class="facility-badge">Solar Training</div>
+            </div>
+            <div class="facility-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-lightning-charge text-primary me-2"></i>Electrical Labs
+              </h4>
+              <p>Modern labs for circuit design, power systems, and solar energy training.</p>
+              <div class="facility-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Circuit Design Stations</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Solar Panel Training Setup</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>PLC & Automation Systems</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Safety Training Equipment</span>
+                </div>
+              </div>
+              <div class="facility-timing mt-3">
+                <i class="bi bi-shield-check text-primary me-2"></i>
+                <span class="small">Safety Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Library -->
+        <div class="col-md-6">
+          <div class="facility-card border-0 shadow-lg h-100">
+            <div class="facility-image">
+              <img src="images/lib.jpeg" alt="Library" class="img-fluid">
+              <div class="facility-badge">Digital Access</div>
+            </div>
+            <div class="facility-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-book-half text-primary me-2"></i>Central Library
+              </h4>
+              <p>Modern library with extensive collection of technical books and digital resources.</p>
+              <div class="facility-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>10,000+ Technical Books</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>5,000+ E-books & Journals</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Quiet Study Areas</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span>Group Discussion Rooms</span>
+                </div>
+              </div>
+              <div class="facility-timing mt-3">
+                <i class="bi bi-clock text-primary me-2"></i>
+                <span class="small">Timing: 8:00 AM - 10:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Amenities -->
+  <section class="campus-amenities py-5 bg-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">Campus Amenities</h2>
+        <p class="lead text-muted">Comfortable Living & Learning Environment</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Masjid -->
+        <div class="col-md-4">
+          <div class="amenity-card border-0 shadow h-100">
+            <div class="amenity-image">
+              <img src="images/masjad.jpg" alt="Campus Masjid" class="img-fluid">
+            </div>
+            <div class="amenity-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-building text-primary me-2"></i>Beautiful Masjid
+              </h4>
+              <p>Spacious campus masjid with separate sections for daily prayers and Friday congregation.</p>
+              <div class="amenity-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Spacious Prayer Hall</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Separate Sections</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Wudu Facilities</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sports Ground -->
+        <div class="col-md-4">
+          <div class="amenity-card border-0 shadow h-100">
+            <div class="amenity-image">
+              <img src="images/college-side-view.jpg" alt="Sports Ground" class="img-fluid">
+            </div>
+            <div class="amenity-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-trophy text-primary me-2"></i>Sports Ground
+              </h4>
+              <p>Large sports ground for cricket, football, volleyball and athletic activities.</p>
+              <div class="amenity-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Cricket Pitch</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Football Field</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Volleyball Court</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Athletic Track</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Green Campus -->
+        <div class="col-md-4">
+          <div class="amenity-card border-0 shadow h-100">
+            <div class="amenity-image">
+              <img src="images/view.jpeg" alt="Green Campus" class="img-fluid">
+            </div>
+            <div class="amenity-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-tree text-primary me-2"></i>Green Campus
+              </h4>
+              <p>Beautiful gardens, grassy lawns, and trees creating peaceful learning environment.</p>
+              <div class="amenity-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Beautiful Gardens</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Grassy Lawns</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Shady Trees</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Walking Paths</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hostel -->
+        <div class="col-md-4">
+          <div class="amenity-card border-0 shadow h-100">
+            <div class="amenity-image">
+              <img src="images/hostel-building.jpg" alt="Student Hostel" class="img-fluid">
+            </div>
+            <div class="amenity-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-house-heart text-primary me-2"></i>Student Hostel
+              </h4>
+              <p>Secure and comfortable accommodation for outstation students.</p>
+              <div class="amenity-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Furnished Rooms</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>24/7 Security</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>WiFi Access</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Mess Facility</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cafeteria -->
+        <div class="col-md-4">
+          <div class="amenity-card border-0 shadow h-100">
+            <div class="amenity-image">
+              <img src="images/canteennn.png" alt="Cafeteria" class="img-fluid">
+            </div>
+            <div class="amenity-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-cup-hot text-primary me-2"></i>Cafeteria
+              </h4>
+              <p>Hygienic food court serving snacks and meals at reasonable prices.</p>
+              <div class="amenity-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Hygienic Kitchen</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Affordable Prices</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Snacks & Meals</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Spacious Seating</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transport -->
+        <div class="col-md-4">
+          <div class="amenity-card border-0 shadow h-100">
+            <div class="amenity-image">
+              <img src="images/busses.jpg" alt="College Bus" class="img-fluid">
+            </div>
+            <div class="amenity-content p-4">
+              <h4 class="fw-bold mb-3">
+                <i class="bi bi-bus-front text-primary me-2"></i>Transport Service
+              </h4>
+              <p>College bus service covering all major areas of Bhakkar district.</p>
+              <div class="amenity-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>8 Dedicated Routes</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>GPS Tracking</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Female Conductors</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-success me-2"></i>
+                  <span>Safe & Comfortable</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Facilities -->
+  <section class="additional-facilities py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">More Facilities</h2>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-wifi fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>WiFi Campus</h6>
+            <p class="small">High-speed internet throughout</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-droplet fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>RO Water Plant</h6>
+            <p class="small">Clean drinking water</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-heart-pulse fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>Medical Room</h6>
+            <p class="small">First aid facility</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-sun fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>Solar Power</h6>
+            <p class="small">Backup power system</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-camera-video fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>CCTV Security</h6>
+            <p class="small">24/7 surveillance</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-car-front fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>Parking Area</h6>
+            <p class="small">Secure parking</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-people fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>Auditorium</h6>
+            <p class="small">300-seat capacity</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="additional-facility text-center p-3">
+            <div class="facility-icon mb-3">
+              <i class="bi bi-bank fs-1" style="color: #032d69;"></i>
+            </div>
+            <h6>ATM Machine</h6>
+            <p class="small">On-campus ATM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Virtual Tour -->
+  <section id="campus-tour" class="campus-tour py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-4" style="color: #032d69;">Virtual Campus Tour</h2>
+          <p class="mb-4">Explore our beautiful campus from anywhere in the world. Take a virtual tour of our labs, workshops, library, and sports facilities.</p>
+          <div class="tour-features mb-4">
+            <div class="feature-item mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <span>360° Virtual Tour</span>
+            </div>
+            <div class="feature-item mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <span>Interactive Campus Map</span>
+            </div>
+            <div class="feature-item mb-2">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <span>Photo Gallery</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <span>Video Walkthroughs</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary btn-lg">
+            <i class="bi bi-play-circle me-2"></i>Start Virtual Tour
+          </a>
+        </div>
+        <div class="col-md-6">
+          <div class="tour-preview position-relative">
+            <img src="images/view.jpeg" alt="Virtual Tour" class="img-fluid rounded shadow-lg">
+            <div class="play-button position-absolute top-50 start-50 translate-middle">
+              <button class="btn btn-danger rounded-circle p-3">
+                <i class="bi bi-play-fill fs-3"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="photo-gallery py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="fw-bold display-5" style="color: #032d69;">Campus Photo Gallery</h2>
+      </div>
+      
+      <div class="row g-3">
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery1.jpg" alt="Campus View 1" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Main Building</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery2.jpg" alt="Campus View 2" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Computer Lab</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery3.jpg" alt="Campus View 3" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Library Interior</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery4.jpg" alt="Campus View 4" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Sports Ground</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery5.jpg" alt="Campus View 5" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Workshop</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery6.jpg" alt="Campus View 6" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Garden Area</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery7.jpg" alt="Campus View 7" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Cafeteria</span>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="#" class="gallery-item">
+            <img src="images/gallery8.jpg" alt="Campus View 8" class="img-fluid rounded">
+            <div class="gallery-overlay">
+              <span>Hostel Building</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      
+      <div class="text-center mt-4">
+        <a href="#" class="btn btn-outline-primary">
+          <i class="bi bi-images me-2"></i>View More Photos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-white pt-5 pb-3" style="background-color: #032d69;">
+    <div class="container">
+      <div class="row gy-4">
+        
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Government College of Technology<br>Premier Technical Education Institute</p>
+          <p><i class="bi bi-telephone me-2"></i>0458-11122233</p>
+          <p><i class="bi bi-envelope me-2"></i>gctbhakkar11@gmail.com</p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="index.html" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="courses.html" class="nav-link text-white-50 ps-0 pb-1">Diploma Programs</a>
+            <a href="admission.html" class="nav-link text-white-50 ps-0 pb-1">Admission 2025</a>
+            <a href="facality.html" class="nav-link text-white-50 ps-0 pb-1">Campus Facilities</a>
+            <a href="events.html" class="nav-link text-white-50 ps-0 pb-1">Events & Activities</a>
+          </nav>
+        </div>
+
+        <!-- Facilities -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Our Facilities</h4>
+          <nav class="nav flex-column">
+            <a href="#academic-facilities" class="nav-link text-white-50 ps-0 pb-1">Academic Facilities</a>
+            <a href="#campus-amenities" class="nav-link text-white-50 ps-0 pb-1">Campus Amenities</a>
+            <a href="#campus-tour" class="nav-link text-white-50 ps-0 pb-1">Virtual Tour</a>
+            <a href="#photo-gallery" class="nav-link text-white-50 ps-0 pb-1">Photo Gallery</a>
+          </nav>
+        </div>
+
+        <!-- Social Media -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Connect With Us</h4>
+          <p>Follow us on social media for updates</p>
+          <div class="social-icons">
+            <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white me-3 fs-4"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+          </div>
+          <div class="mt-4">
+            <h6 class="fw-bold text-warning">Campus Hours</h6>
+            <p class="small mb-0">Mon-Sat: 8:00 AM - 3:00 PM<br>Friday: 8:00 AM - 12:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Copyright -->
+      <div class="text-center">
+        <p class="mb-0">
+          © 2025 Government College of Technology Bhakkar. All Rights Reserved.
+          | Developed by: GCT Bhakkar Web Team
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Search toggle
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+    
+    if(searchToggle) {
+      searchToggle.addEventListener("click", () => {
+        searchInput.classList.toggle("active");
+        const input = searchInput.querySelector("input");
+        if (searchInput.classList.contains("active")) {
+          setTimeout(() => input.focus(), 300);
+        }
+      });
+    }
+
+    // Facility cards animation
+    const facilityCards = document.querySelectorAll('.facility-card');
+    facilityCards.forEach(card => {
+      card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-10px)';
+        this.style.transition = 'transform 0.3s ease';
+      });
+      card.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+      });
+    });
+
+    // Amenity cards hover
+    const amenityCards = document.querySelectorAll('.amenity-card');
+    amenityCards.forEach(card => {
+      card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-5px)';
+        this.style.transition = 'transform 0.3s ease';
+        this.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+      });
+      card.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+        this.style.boxShadow = '';
+      });
+    });
+
+    // Gallery items
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    galleryItems.forEach(item => {
+      item.addEventListener('mouseenter', function() {
+        this.querySelector('img').style.transform = 'scale(1.05)';
+        this.querySelector('.gallery-overlay').style.opacity = '1';
+      });
+      item.addEventListener('mouseleave', function() {
+        this.querySelector('img').style.transform = 'scale(1)';
+        this.querySelector('.gallery-overlay').style.opacity = '0';
+      });
+    });
+
+    // Play button for virtual tour
+    const playButton = document.querySelector('.play-button button');
+    if(playButton) {
+      playButton.addEventListener('click', function() {
+        alert('Virtual campus tour will open. In actual implementation, embed 360° tour here.');
+      });
+    }
+
+    // Overview items animation
+    const overviewItems = document.querySelectorAll('.overview-item');
+    overviewItems.forEach(item => {
+      item.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-5px)';
+        this.style.transition = 'transform 0.3s ease';
+      });
+      item.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+      });
+    });
+  </script>
+
+  <style>
+    /* Custom Styles */
+    .facilities-hero {
+      height: 400px;
+      display: flex;
+      align-items: center;
+      background-attachment: fixed;
+    }
+    
+    .overview-item {
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+    
+    .overview-icon {
+      width: 70px;
+      height: 70px;
+      background: #f0f7ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+    
+    .facility-card {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    
+    .facility-image {
+      position: relative;
+      height: 250px;
+      overflow: hidden;
+    }
+    
+    .facility-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    
+    .facility-card:hover .facility-image img {
+      transform: scale(1.1);
+    }
+    
+    .facility-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: white;
+      color: #032d69;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+    
+    .facility-features {
+      margin-top: 15px;
+    }
+    
+    .feature-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    
+    .amenity-card {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    
+    .amenity-image {
+      height: 200px;
+      overflow: hidden;
+    }
+    
+    .amenity-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    
+    .amenity-card:hover .amenity-image img {
+      transform: scale(1.1);
+    }
+    
+    .additional-facility {
+      transition: transform 0.3s ease;
+    }
+    
+    .additional-facility:hover {
+      transform: translateY(-5px);
+    }
+    
+    .facility-icon {
+      width: 60px;
+      height: 60px;
+      background: #f0f7ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+    
+    .tour-preview {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+    
+    .play-button button {
+      transition: transform 0.3s ease;
+    }
+    
+    .play-button button:hover {
+      transform: scale(1.1);
+    }
+    
+    .gallery-item {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+    
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(3, 45, 105, 0.8);
+      color: white;
+      padding: 10px;
+      text-align: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    
+    @media (max-width: 768px) {
+      .facilities-hero {
+        height: 300px;
+      }
+      
+      .facility-image {
+        height: 200px;
+      }
+      
+      .amenity-image {
+        height: 150px;
+      }
+    }
+  </style>
+</body>
+</html>

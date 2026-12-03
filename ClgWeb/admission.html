@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCT Bhakkar - Admission</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="check.css">
+  <link rel="stylesheet" href="animate.css">
+  <style>
+    /* Admission Page Specific Styles */
+    :root {
+      --primary-blue: #032d69;
+      --secondary-blue: #0a4cb5;
+      --accent-yellow: #fdd835;
+      --light-yellow: #fff3cd;
+      --light-gray: #f8f9fa;
+      --dark-gray: #6c757d;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f7ff;
+    }
+    
+    .admission-hero {
+      background: linear-gradient(135deg, rgba(3, 45, 105, 0.9) 0%, rgba(10, 76, 181, 0.85) 100%), 
+                  url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover;
+      color: white;
+      padding: 120px 0 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .admission-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .hero-subtitle {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      opacity: 0.9;
+    }
+    
+    .apply-btn {
+      background: linear-gradient(135deg, var(--accent-yellow) 0%, #ff9800 100%);
+      color: var(--primary-blue);
+      border: none;
+      padding: 15px 40px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(253, 216, 53, 0.4);
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    
+    .apply-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.7s;
+      z-index: -1;
+    }
+    
+    .apply-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(253, 216, 53, 0.6);
+    }
+    
+    .apply-btn:hover::before {
+      left: 100%;
+    }
+    
+    .section-title {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 3rem;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: var(--accent-yellow);
+      border-radius: 2px;
+    }
+    
+    .process-steps {
+      position: relative;
+      padding-top: 20px;
+    }
+    
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      height: 3px;
+      background: linear-gradient(to right, var(--primary-blue), var(--accent-yellow), var(--primary-blue));
+      z-index: 1;
+    }
+    
+    .step-card {
+      position: relative;
+      z-index: 2;
+      background: white;
+      padding: 30px 20px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      min-height: 220px;
+      transition: all 0.4s ease;
+      border: 1px solid rgba(3, 45, 105, 0.1);
+      text-align: center;
+    }
+    
+    .step-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 15px 35px rgba(3, 45, 105, 0.15);
+      border-color: var(--accent-yellow);
+    }
+    
+    .step-number {
+      width: 70px;
+      height: 70px;
+      background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0 auto 20px;
+      position: relative;
+      box-shadow: 0 5px 15px rgba(3, 45, 105, 0.3);
+    }
+    
+    .step-number::after {
+      content: '';
+      position: absolute;
+      top: -5px;
+      left: -5px;
+      right: -5px;
+      bottom: -5px;
+      border-radius: 50%;
+      border: 2px dashed var(--accent-yellow);
+      animation: spin 20s linear infinite;
+    }
+    
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    
+    .requirements-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    
+    .requirements-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      position: relative;
+      padding-left: 35px;
+      transition: all 0.3s;
+    }
+    
+    .requirements-list li:hover {
+      background: rgba(3, 45, 105, 0.03);
+      padding-left: 40px;
+    }
+    
+    .requirements-list li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #28a745;
+      font-weight: bold;
+      font-size: 1.2rem;
+      background: rgba(40, 167, 69, 0.1);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .form-section {
+      background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+      border: 1px solid rgba(3, 45, 105, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .form-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 150px;
+      height: 150px;
+      background: linear-gradient(135deg, rgba(253, 216, 53, 0.1) 0%, rgba(253, 216, 53, 0.05) 100%);
+      border-radius: 0 0 0 100%;
+    }
+    
+    .admission-card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: all 0.4s ease;
+      height: 100%;
+      background: white;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+    
+    .admission-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(3, 45, 105, 0.15);
+    }
+    
+    .card-header-custom {
+      background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .card-header-custom::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 100px;
+      height: 200px;
+      background: rgba(255,255,255,0.1);
+      transform: rotate(30deg);
+    }
+    
+    .program-highlight {
+      border-left: 4px solid var(--accent-yellow);
+      padding-left: 20px;
+      margin: 25px 0;
+      background: rgba(253, 216, 53, 0.05);
+      padding: 15px 20px;
+      border-radius: 0 10px 10px 0;
+    }
+    
+    .fee-structure {
+      background: linear-gradient(135deg, #f8f9fa, #ffffff);
+      border-radius: 12px;
+      padding: 25px;
+      margin-top: 25px;
+      border: 1px solid rgba(3, 45, 105, 0.1);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    }
+    
+    .fee-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px dashed #ddd;
+      transition: all 0.3s;
+    }
+    
+    .fee-item:hover {
+      background: rgba(3, 45, 105, 0.02);
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+    
+    .fee-total {
+      font-weight: bold;
+      color: var(--primary-blue);
+      font-size: 1.3rem;
+      border-bottom: none;
+      background: rgba(3, 45, 105, 0.05);
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    
+    .admission-btn {
+      background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+      color: white;
+      border: none;
+      padding: 14px 35px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s;
+      box-shadow: 0 5px 15px rgba(3, 45, 105, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .admission-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.7s;
+    }
+    
+    .admission-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(3, 45, 105, 0.4);
+    }
+    
+    .admission-btn:hover::before {
+      left: 100%;
+    }
+    
+    .deadline-box {
+      background: linear-gradient(135deg, var(--light-yellow), #ffecb3);
+      border: 1px solid rgba(255, 193, 7, 0.3);
+      border-radius: 15px;
+      padding: 25px;
+      margin: 20px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .deadline-box::before {
+      content: '⏰';
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 3rem;
+      opacity: 0.1;
+    }
+    
+    .deadline-date {
+      color: #d35400;
+      font-weight: bold;
+      font-size: 1.4rem;
+      background: white;
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 50px;
+      box-shadow: 0 3px 10px rgba(211, 84, 0, 0.2);
+    }
+    
+    .program-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: var(--accent-yellow);
+      color: var(--primary-blue);
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    
+    .form-control, .form-select {
+      border: 1px solid rgba(3, 45, 105, 0.2);
+      border-radius: 10px;
+      padding: 12px 15px;
+      transition: all 0.3s;
+    }
+    
+    .form-control:focus, .form-select:focus {
+      border-color: var(--accent-yellow);
+      box-shadow: 0 0 0 0.25rem rgba(253, 216, 53, 0.25);
+    }
+    
+    .form-label {
+      font-weight: 600;
+      color: var(--primary-blue);
+      margin-bottom: 8px;
+    }
+    
+    .required-star {
+      color: #dc3545;
+    }
+    
+    .contact-section {
+      background: linear-gradient(135deg, var(--primary-blue), #0542b0);
+      color: white;
+      padding: 80px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .contact-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+    }
+    
+    .contact-info-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      padding: 15px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+    
+    .contact-info-item:hover {
+      background: rgba(255,255,255,0.2);
+      transform: translateX(10px);
+    }
+    
+    .contact-icon {
+      width: 50px;
+      height: 50px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+    
+    .floating-alert {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+      color: white;
+      padding: 15px 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      z-index: 1000;
+      display: none;
+      animation: slideInRight 0.5s ease;
+      max-width: 350px;
+    }
+    
+    @keyframes slideInRight {
+      from { transform: translateX(100%); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+    
+    @keyframes slideOutRight {
+      from { transform: translateX(0); opacity: 1; }
+      to { transform: translateX(100%); opacity: 0; }
+    }
+    
+    .progress-indicator {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 4px;
+      background: linear-gradient(to right, var(--accent-yellow), #ff9800);
+      z-index: 9999;
+      transition: width 0.3s;
+    }
+    
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .process-steps::before {
+        display: none;
+      }
+      
+      .step-card {
+        margin-bottom: 30px;
+      }
+      
+      .form-section {
+        padding: 25px;
+      }
+      
+      .contact-section {
+        padding: 50px 0;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .admission-hero {
+        padding: 80px 0 50px;
+      }
+      
+      .hero-title {
+        font-size: 2rem;
+      }
+      
+      .form-section {
+        padding: 20px;
+      }
+    }
+    
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary-blue);
+      border-radius: 5px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--secondary-blue);
+    }
+    
+    /* Print styles */
+    @media print {
+      .admission-hero, .contact-section, footer, .apply-btn, .admission-btn {
+        background: white !important;
+        color: black !important;
+      }
+      
+      .admission-card, .form-section, .step-card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+      }
+      
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Progress Indicator -->
+  <div class="progress-indicator"></div>
+  
+  <!-- HEADER - Same as your main page -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top" style="background-color: #032d69;">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="check.html">
+        <img src="images/logo.png" alt="Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+      </a>
+      <!-- Navbar -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="check.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about2.html">About</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#">Courses</a></li>
+          <li class="nav-item"><a class="nav-link px-3 active" href="#">Admission</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#">Projects</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#">Facilities</a></li>
+        </ul>
+      </div>
+      <!-- Search -->
+      <div class="search-box position-relative">
+        <button id="searchToggle" class="btn text-white fs-4">
+          <i class="bi bi-search"></i>
+        </button>
+        <div class="search-input position-absolute end-0">
+          <input type="text" class="form-control" placeholder="Search here...">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Admission Hero Section -->
+  <section class="admission-hero">
+    <div class="container">
+      <h1 class="hero-title animate__animated animate__fadeInDown">Admission <span class="text-warning">2025</span></h1>
+      <p class="hero-subtitle animate__animated animate__fadeInUp animate__delay-1s">Begin Your Technical Journey at GCT Bhakkar</p>
+      <p class="fs-5 mb-4 animate__animated animate__fadeInUp animate__delay-2s">Applications are now open for Diploma Programs and Short-Term Skill Development Courses</p>
+      <a href="#apply-now" class="btn apply-btn animate__animated animate__pulse animate__delay-3s">
+        Apply Now <i class="bi bi-arrow-right ms-2"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Admission Process -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold section-title" style="color: #032d69;">Admission <span class="text-warning">Process</span></h2>
+      
+      <div class="row process-steps">
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="step-card animate__animated animate__fadeInUp">
+            <div class="step-number">1</div>
+            <h4 class="text-center fw-bold" style="color: #032d69;">Application</h4>
+            <p class="text-center">Submit online or offline application form with required documents</p>
+          </div>
+        </div>
+        
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="step-card animate__animated animate__fadeInUp animate__delay-1s">
+            <div class="step-number">2</div>
+            <h4 class="text-center fw-bold" style="color: #032d69;">Document Verification</h4>
+            <p class="text-center">Submit original documents for verification at admission office</p>
+          </div>
+        </div>
+        
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="step-card animate__animated animate__fadeInUp animate__delay-2s">
+            <div class="step-number">3</div>
+            <h4 class="text-center fw-bold" style="color: #032d69;">Entry Test/Interview</h4>
+            <p class="text-center">Appear for entry test or interview (if required for the program)</p>
+          </div>
+        </div>
+        
+        <div class="col-md-3 col-sm-6 mb-4">
+          <div class="step-card animate__animated animate__fadeInUp animate__delay-3s">
+            <div class="step-number">4</div>
+            <h4 class="text-center fw-bold" style="color: #032d69;">Fee Submission</h4>
+            <p class="text-center">Pay admission fee and complete enrollment process</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs & Requirements -->
+  <section class="py-5" style="background-color: #f8f9fa;">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-4" style="color: #032d69;">Diploma <span class="text-warning">Programs</span></h2>
+          
+          <div class="row g-4">
+            <!-- CIT Card -->
+            <div class="col-md-6">
+              <div class="card admission-card">
+                <span class="program-badge">Most Popular</span>
+                <div class="card-header-custom">
+                  <h4 class="mb-0">CIT</h4>
+                  <p class="mb-0">Computer Information Technology</p>
+                </div>
+                <div class="card-body">
+                  <div class="program-highlight">
+                    <h5>Duration: 3 Years</h5>
+                    <p class="mb-2"><strong>Eligibility:</strong> Matric with Science</p>
+                    <p><strong>Seats:</strong> 60 per session</p>
+                  </div>
+                  <ul class="requirements-list">
+                    <li>Matric Certificate & Marksheet</li>
+                    <li>CNIC/B-Form</li>
+                    <li>Domicile Certificate</li>
+                    <li>6 Passport Size Photos</li>
+                  </ul>
+                  <div class="fee-structure">
+                    <h6 class="fw-bold">Fee Structure (Per Semester)</h6>
+                    <div class="fee-item">
+                      <span>Admission Fee</span>
+                      <span>Rs. 5,000</span>
+                    </div>
+                    <div class="fee-item">
+                      <span>Tuition Fee</span>
+                      <span>Rs. 12,000</span>
+                    </div>
+                    <div class="fee-item">
+                      <span>Other Charges</span>
+                      <span>Rs. 3,000</span>
+                    </div>
+                    <div class="fee-item fee-total">
+                      <span>Total</span>
+                      <span>Rs. 20,000</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- MT Card -->
+            <div class="col-md-6">
+              <div class="card admission-card">
+                <div class="card-header-custom">
+                  <h4 class="mb-0">MT</h4>
+                  <p class="mb-0">Mechanical Technology</p>
+                </div>
+                <div class="card-body">
+                  <div class="program-highlight">
+                    <h5>Duration: 3 Years</h5>
+                    <p class="mb-2"><strong>Eligibility:</strong> Matric with Science</p>
+                    <p><strong>Seats:</strong> 60 per session</p>
+                  </div>
+                  <ul class="requirements-list">
+                    <li>Matric Certificate & Marksheet</li>
+                    <li>CNIC/B-Form</li>
+                    <li>Domicile Certificate</li>
+                    <li>6 Passport Size Photos</li>
+                  </ul>
+                  <div class="fee-structure">
+                    <h6 class="fw-bold">Fee Structure (Per Semester)</h6>
+                    <div class="fee-item">
+                      <span>Admission Fee</span>
+                      <span>Rs. 5,000</span>
+                    </div>
+                    <div class="fee-item">
+                      <span>Tuition Fee</span>
+                      <span>Rs. 10,000</span>
+                    </div>
+                    <div class="fee-item">
+                      <span>Lab Charges</span>
+                      <span>Rs. 5,000</span>
+                    </div>
+                    <div class="fee-item fee-total">
+                      <span>Total</span>
+                      <span>Rs. 20,000</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Short Term Programs -->
+            <div class="col-12 mt-4">
+              <div class="deadline-box">
+                <h4 class="fw-bold" style="color: #032d69;">📢 Short-Term Skill Development Programs (6 Months)</h4>
+                <p class="mb-2">Applications are open for 6-month skill development programs:</p>
+                <ul class="mb-2">
+                  <li>Domestic & General Electrician</li>
+                  <li>Building Painter</li>
+                  <li>Sanitary and Water Line Technician</li>
+                  <li>Shuttering & Scaffolding</li>
+                </ul>
+                <p class="mb-0"><strong>Eligibility:</strong> Minimum Middle Pass | <strong>Fee:</strong> Rs. 8,000 (Complete Course)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Important Dates & Requirements -->
+        <div class="col-lg-4">
+          <div class="form-section">
+            <h3 class="fw-bold mb-4" style="color: #032d69;">Important <span class="text-warning">Dates</span></h3>
+            
+            <div class="deadline-box mb-4">
+              <h5 class="fw-bold">Admission Deadline</h5>
+              <p class="deadline-date">October 15, 2025</p>
+              <p class="small">Last date to submit admission forms for Fall 2025 session</p>
+            </div>
+            
+            <div class="mb-4">
+              <h5 class="fw-bold" style="color: #032d69;">Entry Test Schedule</h5>
+              <p><strong>CIT Program:</strong> October 20, 2025</p>
+              <p><strong>Other Programs:</strong> October 22, 2025</p>
+              <p class="small">Tests will be conducted at GCT Bhakkar Campus</p>
+            </div>
+            
+            <div class="mb-4">
+              <h5 class="fw-bold" style="color: #032d69;">Required Documents</h5>
+              <ul class="requirements-list">
+                <li>Matric Certificate & Marksheet (Original + 2 copies)</li>
+                <li>CNIC/B-Form (Copy)</li>
+                <li>Father's CNIC (Copy)</li>
+                <li>Domicile Certificate (Copy)</li>
+                <li>6 Recent Passport Size Photos (Blue Background)</li>
+                <li>Character Certificate from last institute</li>
+                <li>Medical Fitness Certificate</li>
+              </ul>
+            </div>
+            
+            <div class="text-center">
+              <a href="#" class="btn admission-btn">
+                <i class="bi bi-download me-2"></i>Download Admission Form
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section class="py-5" id="apply-now">
+    <div class="container">
+      <h2 class="text-center fw-bold section-title" style="color: #032d69;">Online <span class="text-warning">Application</span></h2>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="form-section">
+            <form id="admissionForm">
+              <div class="row mb-4">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label fw-bold">Full Name <span class="required-star">*</span></label>
+                  <input type="text" class="form-control" id="fullName" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="fatherName" class="form-label fw-bold">Father's Name <span class="required-star">*</span></label>
+                  <input type="text" class="form-control" id="fatherName" required>
+                </div>
+              </div>
+              
+              <div class="row mb-4">
+                <div class="col-md-6">
+                  <label for="cnic" class="form-label fw-bold">CNIC/B-Form No <span class="required-star">*</span></label>
+                  <input type="text" class="form-control" id="cnic" placeholder="XXXXX-XXXXXXX-X" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="dob" class="form-label fw-bold">Date of Birth <span class="required-star">*</span></label>
+                  <input type="date" class="form-control" id="dob" required>
+                </div>
+              </div>
+              
+              <div class="row mb-4">
+                <div class="col-md-6">
+                  <label for="phone" class="form-label fw-bold">Phone Number <span class="required-star">*</span></label>
+                  <input type="tel" class="form-control" id="phone" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-bold">Email Address</label>
+                  <input type="email" class="form-control" id="email">
+                </div>
+              </div>
+              
+              <div class="row mb-4">
+                <div class="col-md-6">
+                  <label for="address" class="form-label fw-bold">Permanent Address <span class="required-star">*</span></label>
+                  <textarea class="form-control" id="address" rows="2" required></textarea>
+                </div>
+                <div class="col-md-6">
+                  <label for="program" class="form-label fw-bold">Select Program <span class="required-star">*</span></label>
+                  <select class="form-select" id="program" required>
+                    <option value="">Choose Program</option>
+                    <option value="cit">Computer Information Technology (CIT)</option>
+                    <option value="mt">Mechanical Technology (MT)</option>
+                    <option value="et">Electrical Technology (ET)</option>
+                    <option value="ct">Civil Technology (CT)</option>
+                    <option value="elect">Electronics Technology (ELECT)</option>
+                    <option value="electrician">Domestic & General Electrician (6 Months)</option>
+                    <option value="painter">Building Painter (6 Months)</option>
+                    <option value="plumber">Sanitary and Water Line Technician (6 Months)</option>
+                    <option value="shuttering">Shuttering & Scaffolding (6 Months)</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="row mb-4">
+                <div class="col-md-6">
+                  <label for="qualification" class="form-label fw-bold">Highest Qualification <span class="required-star">*</span></label>
+                  <select class="form-select" id="qualification" required>
+                    <option value="">Select Qualification</option>
+                    <option value="matric">Matric</option>
+                    <option value="fsc">F.Sc (Pre-Engineering)</option>
+                    <option value="ics">I.C.S</option>
+                    <option value="middle">Middle</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="marks" class="form-label fw-bold">Obtained Marks <span class="required-star">*</span></label>
+                  <input type="number" class="form-control" id="marks" min="0" max="1100" required>
+                </div>
+              </div>
+              
+              <div class="mb-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                  <label class="form-check-label" for="agreeTerms">
+                    I hereby declare that all information provided is true and correct to the best of my knowledge.
+                  </label>
+                </div>
+              </div>
+              
+              <div class="text-center">
+                <button type="submit" class="btn admission-btn px-5">Submit Application</button>
+                <p class="mt-3 small text-muted">After submission, you'll receive an application number for tracking</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact for Admission -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-4">Need Help with Admission?</h2>
+          <p class="fs-5 mb-4">Our admission team is available to assist you with the application process, document requirements, and any queries you may have.</p>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="contact-info-item">
+                <div class="contact-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold">Admission Office</h5>
+                  <p class="mb-0">0458-11122233</p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <div class="contact-icon">
+                  <i class="bi bi-clock-fill"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold">Office Hours</h5>
+                  <p class="mb-0">8:00 AM - 3:00 PM (Mon-Sat)</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-6">
+              <div class="contact-info-item">
+                <div class="contact-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold">Email Address</h5>
+                  <p class="mb-0">admissions@gctbhakkar.edu.pk</p>
+                </div>
+              </div>
+              
+              <div class="contact-info-item">
+                <div class="contact-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div>
+                  <h5 class="fw-bold">Visit Us</h5>
+                  <p class="mb-0">Near DHQ Hospital, Bhakkar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center mt-5 mt-lg-0">
+          <div class="bg-white p-4 rounded" style="color: #032d69; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+            <h4 class="fw-bold mb-3">Admission Queries</h4>
+            <p>For urgent queries, visit our admission office during office hours</p>
+            <a href="check.html" class="btn btn-warning fw-bold mt-2">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Alert -->
+  <div class="floating-alert" id="successAlert">
+    <div class="d-flex align-items-center">
+      <i class="bi bi-check-circle-fill fs-3 me-3"></i>
+      <div>
+        <h6 class="mb-0">Application Submitted!</h6>
+        <p class="mb-0 small">Your application has been received successfully.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer - Same as your main page -->
+  <footer class="text-white pt-5 pb-3" style="background-color: #032d69;">
+    <div class="container">
+      <div class="row gy-4">
+        
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Shaping bright minds for a brighter tomorrow.</p>
+          <p>📞 <span class="text-light">0458-11122233</span></p>
+          <p>📧 <a href="mailto:gctbhakkar11@gmail.com" class="text-light text-decoration-none">gctbhakkar11@gmail.com</a></p>
+          <p>🚗 Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Other Pages -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Other Pages</h4>
+          <nav class="nav flex-column">
+            <a href="check.html" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="about2.html" class="nav-link text-white-50 ps-0 pb-1">About</a>
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">Programs</a>
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">Faculty</a>
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">Events & Activities</a>
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">Online Admission</a>
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">Student Portal</a>
+            <a href="#" class="nav-link text-white-50 ps-0 pb-1">FAQ</a>
+          </nav>
+        </div>
+
+        <!-- Office Hours -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Office Hours</h4>
+          <p>⌚ Mon–Sat: 08:00 AM – 03:00 PM</p>
+          <p class="text-white-50">
+            Visit us during office hours for admissions inquiries and assistance.
+          </p>
+          <button class="btn btn-outline-light btn-sm fw-bold mt-2" onclick="window.print()">Print This Page</button>
+        </div>
+      </div>
+
+      <hr class="border-light my-4" />
+
+      <!-- Footer Bottom -->
+      <div class="text-center">
+        <p class="mb-0 fs-6 text-white-50">
+          © 2025 All Rights Reserved — <span class="text-warning fw-semibold">Government College of Technology Bhakkar</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Search toggle animation (same as main page)
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+
+    if(searchToggle) {
+      searchToggle.addEventListener("click", () => {
+        searchInput.classList.toggle("active");
+        const input = searchInput.querySelector("input");
+        if (searchInput.classList.contains("active")) {
+          setTimeout(() => input.focus(), 300);
+        }
+      });
+    }
+
+    // Progress indicator on scroll
+    window.addEventListener('scroll', function() {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.querySelector('.progress-indicator').style.width = scrolled + '%';
+    });
+
+    // Admission Form Submission
+    document.getElementById('admissionForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Generate random application number
+      const appNumber = 'GCT' + Math.floor(100000 + Math.random() * 900000);
+      
+      // Show floating alert
+      const alert = document.getElementById('successAlert');
+      alert.style.display = 'block';
+      alert.innerHTML = `
+        <div class="d-flex align-items-center">
+          <i class="bi bi-check-circle-fill fs-3 me-3" style="color: #28a745;"></i>
+          <div>
+            <h6 class="mb-0">Application Submitted Successfully!</h6>
+            <p class="mb-0 small">Your Application Number: <strong>${appNumber}</strong></p>
+          </div>
+        </div>
+      `;
+      
+      // Hide alert after 10 seconds
+      setTimeout(() => {
+        alert.style.animation = 'slideOutRight 0.5s ease';
+        setTimeout(() => {
+          alert.style.display = 'none';
+          alert.style.animation = '';
+        }, 500);
+      }, 10000);
+      
+      // Reset form
+      this.reset();
+      
+      // Scroll to top
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+
+    // Form validation for CNIC
+    document.getElementById('cnic').addEventListener('input', function(e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length > 13) value = value.substring(0, 13);
+      
+      if (value.length > 5) {
+        value = value.substring(0, 5) + '-' + value.substring(5);
+      }
+      if (value.length > 13) {
+        value = value.substring(0, 13) + '-' + value.substring(13);
+      }
+      
+      e.target.value = value;
+    });
+
+    // Form validation for phone
+    document.getElementById('phone').addEventListener('input', function(e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length > 11) value = value.substring(0, 11);
+      
+      if (value.length > 4) {
+        value = value.substring(0, 4) + '-' + value.substring(4);
+      }
+      if (value.length > 9) {
+        value = value.substring(0, 9) + '-' + value.substring(9);
+      }
+      
+      e.target.value = value;
+    });
+
+    // Close floating alert on click
+    document.getElementById('successAlert').addEventListener('click', function() {
+      this.style.animation = 'slideOutRight 0.5s ease';
+      setTimeout(() => {
+        this.style.display = 'none';
+        this.style.animation = '';
+      }, 500);
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if(targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if(targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Add animation on scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.querySelectorAll('.step-card, .admission-card, .form-section').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
